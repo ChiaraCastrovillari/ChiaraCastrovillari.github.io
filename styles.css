@@ -96,7 +96,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid var(--color-border);
   display: block;
 }
-.profile-text { max-width: 680px; }
+.profile-text { width: 100%; max-width: 820px; }
 .profile-text h1 {
   font-family: var(--font-serif);
   font-size: 2rem;
