@@ -96,7 +96,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid var(--color-border);
   display: block;
 }
-.profile-text { max-width: 560px; }
+.profile-text { max-width: 680px; }
 .profile-text h1 {
   font-family: var(--font-serif);
   font-size: 2rem;
@@ -107,7 +107,7 @@ a:hover { text-decoration: underline; }
   color: var(--color-muted);
   font-size: 1rem;
 }
-.intro { margin: 0; text-align: left; }
+.intro { margin: 0; text-align: justify; hyphens: auto; }
 .cv-link { font-weight: 600; }
 
 /* Work entries (works in progress / pre-doctoral research) */
